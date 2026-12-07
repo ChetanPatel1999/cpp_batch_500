@@ -4,9 +4,9 @@ int main()
 {
     int i, n;
     cout << "enter number = ";
-    cin >> n;
-    for (i = 1; i <= 10; i++) 
+    cin >> n; //6
+    for (i = 1; i <= 10; i++)
     {
-        cout << n * i << endl;
+        cout << n << " x " << i << " = " << n * i << endl;
     }
 }
