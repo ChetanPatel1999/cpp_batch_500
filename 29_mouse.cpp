@@ -33,7 +33,5 @@ int main()
     m2.setMouse("dell", 200, 4.9);
     m2.getMouse();
 
-
-    
     return 0;
 }
