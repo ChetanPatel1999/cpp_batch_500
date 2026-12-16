@@ -2,10 +2,10 @@
 using namespace std;
 class Demo
 {
-    int a;
-    int b;
-    static int c;
-    static int d;
+    int a;        // non static
+    int b;        // non static
+    static int c; // static variable
+    static int d; // static variable
 
 public:
     void setData(int r, int s, int t, int u)
