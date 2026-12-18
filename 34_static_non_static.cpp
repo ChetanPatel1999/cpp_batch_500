@@ -44,17 +44,23 @@ public:
         cout << "---------------------" << endl;
     }
 
-    void getTotalStudent()
+    static void getTotalStudent()
     {
         printf("total student= %d\n", totalStudent);
         cout << "-----------------------------" << endl;
     }
 
-    void getTotalResult()
+    static void getTotalResult()
     {
         cout << "totalPass : " << totalPass << endl;
         cout << "totalFail : " << totalFail << endl;
         cout << "-----------------------------" << endl;
+    }
+    static void displayInfo()
+    {
+        int a = 12;
+        cout << "a = " << a << endl;
+        cout << "this class is used to store sudent information" << endl;
     }
 };
 int student::totalStudent = 0;
@@ -74,8 +80,8 @@ int main()
     s3.getResultCard();
     s4.getResultCard();
 
-    s1.getTotalStudent();
-    s1.getTotalResult();
+    student::getTotalStudent();
+    student::getTotalResult();
 
     return 0;
 }

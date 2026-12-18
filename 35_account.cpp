@@ -10,7 +10,7 @@ class account
     static string bank_name;
 
 public:
-    void createAccount(string ahn, string an, int b)
+    void createAccount(string ahn, string an, int b) // ac2
     {
         account_holder_name = ahn;
         account_no = an;
@@ -28,16 +28,19 @@ public:
         cout << "balance : " << balance << endl;
         cout << "----------------------------" << endl;
     }
-    void getTotalAccountCount()
+
+    static void getTotalAccountCount()
     {
         cout << "total account = " << total_account << endl;
         cout << "-----------------------------" << endl;
     }
-    void getTotalBankBalance()
+
+    static void getTotalBankBalance()
     {
         cout << "total bank balance = " << total_bank_balance << endl;
         cout << "-----------------------------" << endl;
     }
+
     void deposite(int amount)
     {
         balance = balance + amount;
@@ -68,6 +71,7 @@ string account::bank_name = "HDFC";
 int main()
 {
     account ac1, ac2, ac3;
+
     ac1.createAccount("amique", "1234", 500);
     ac2.createAccount("krish", "1236", 3000);
     ac3.createAccount("sandip", "1238", 8000);
@@ -76,8 +80,8 @@ int main()
     ac2.getAccountDetail();
     ac3.getAccountDetail();
 
-    ac1.getTotalAccountCount();
-    ac1.getTotalBankBalance();
+    account::getTotalAccountCount();
+    account::getTotalBankBalance();
 
     ac1.deposite(3000);
     ac3.deposite(400);
@@ -86,7 +90,7 @@ int main()
     ac2.getAccountDetail();
     ac3.getAccountDetail();
 
-    ac1.getTotalBankBalance();
+    account::getTotalBankBalance();
 
     ac1.withdraw(20000);
 
